@@ -1,0 +1,66 @@
+{
+  "source": "main.mcp_poc.inventory_risk",
+  "retrieved_at": "2026-12-02T04:20:02.095Z",
+  "conversation_id": "01f1ee07928319fd90a25f08fa591699",
+  "message_id": "01f1ee07928d162b89a3844e8e6a402b",
+  "statement_id": "01f1ee07-95ff-1524-b057-414518cb51b7",
+  "query": "SELECT region, dc_id, sku_id, risk_level, shortage_qty, on_hand_qty, daily_demand, reorder_point, days_of_cover\nFROM main.mcp_poc.inventory_risk\nORDER BY region, dc_id, sku_id",
+  "row_count": 5,
+  "rows": [
+    {
+      "region": "APAC",
+      "dc_id": "DC-09",
+      "sku_id": "SKU-2002",
+      "risk_level": "HIGH",
+      "shortage_qty": 45,
+      "on_hand_qty": 75,
+      "daily_demand": 20,
+      "reorder_point": 120,
+      "days_of_cover": 3.75
+    },
+    {
+      "region": "APAC",
+      "dc_id": "DC-17",
+      "sku_id": "SKU-1001",
+      "risk_level": "CRITICAL",
+      "shortage_qty": 60,
+      "on_hand_qty": 40,
+      "daily_demand": 30,
+      "reorder_point": 100,
+      "days_of_cover": 1.33
+    },
+    {
+      "region": "APAC",
+      "dc_id": "DC-21",
+      "sku_id": "SKU-3003",
+      "risk_level": "NORMAL",
+      "shortage_qty": 0,
+      "on_hand_qty": 240,
+      "daily_demand": 40,
+      "reorder_point": 180,
+      "days_of_cover": 6
+    },
+    {
+      "region": "EMEA",
+      "dc_id": "DC-03",
+      "sku_id": "SKU-4004",
+      "risk_level": "CRITICAL",
+      "shortage_qty": 78,
+      "on_hand_qty": 12,
+      "daily_demand": 25,
+      "reorder_point": 90,
+      "days_of_cover": 0.48
+    },
+    {
+      "region": "NAM",
+      "dc_id": "DC-11",
+      "sku_id": "SKU-5005",
+      "risk_level": "NORMAL",
+      "shortage_qty": 0,
+      "on_hand_qty": 320,
+      "daily_demand": 35,
+      "reorder_point": 200,
+      "days_of_cover": 9.14
+    }
+  ]
+}

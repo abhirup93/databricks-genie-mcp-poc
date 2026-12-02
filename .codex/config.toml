@@ -1,0 +1,9 @@
+[mcp_servers.supply-chain-genie]
+
+url = "https://dbc-b969ce2a-e147.cloud.databricks.com/api/2.0/mcp/genie/01f1edff9ff01528ab0e23525458b8f3"
+
+bearer_token_env_var = "DATABRICKS_MCP_TOKEN"
+
+startup_timeout_sec = 60
+
+tool_timeout_sec = 300
